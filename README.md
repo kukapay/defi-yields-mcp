@@ -2,6 +2,10 @@
 
 An MCP server for AI agents to explore DeFi yield opportunities, powered by DefiLlama.
 
+<a href="https://glama.ai/mcp/servers/@kukapay/defi-yields-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@kukapay/defi-yields-mcp/badge" alt="defi-yields-mcp MCP server" />
+</a>
+
 [![Discord](https://img.shields.io/discord/1353556181251133481?cacheSeconds=3600)](https://discord.gg/aRnuu2eJ)
 ![GitHub License](https://img.shields.io/github/license/kukapay/defi-yields-mcp)
 ![Python Version](https://img.shields.io/badge/python-3.10+-blue)
