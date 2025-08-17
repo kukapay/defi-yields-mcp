@@ -7,6 +7,8 @@ An MCP server for AI agents to explore DeFi yield opportunities, powered by Defi
 ![Python Version](https://img.shields.io/badge/python-3.10+-blue)
 ![Status](https://img.shields.io/badge/status-active-brightgreen.svg)
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/kukapay/defi-yields-mcp)](https://archestra.ai/mcp-catalog/kukapay__defi-yields-mcp)
+
 ## Features
 
 - **Data Fetching Tool**: The `get_yield_pools` tool retrieves DeFi yield pool data from the DefiLlama, allowing filtering by chain (e.g., Ethereum, Solana) or project (e.g., Lido, Aave).
