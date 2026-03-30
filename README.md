@@ -13,6 +13,10 @@ An MCP server for AI agents to explore DeFi yield opportunities, powered by Defi
 - **Analysis Prompt**: The `analyze_yields` prompt generates tailored instructions for AI agents to analyze yield pool data, focusing on key metrics like APY, 30-day mean APY, and predictions.
 - **Packaged for Ease**: Run the server directly with `uvx defi-yields-mcp`.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-defi-yields-mcp).
+
 ## Installation
 
 To use the server with Claude Desktop, you can either install it automatically or manually configure the Claude Desktop configuration file.
